@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.examplea.assignment.Controllers.registerController"
+            prefWidth="600" prefHeight="717">
+
+    <children>
+        <VBox alignment="CENTER" spacing="20" AnchorPane.topAnchor="100.0"
+              AnchorPane.leftAnchor="40.0" AnchorPane.rightAnchor="40.0">
+
+            <Label text="REGISTER">
+                <font>
+                    <Font size="35.0" />
+                </font>
+            </Label>
+
+            <VBox spacing="10" prefWidth="500">
+                <Label text="FIRSTNAME" />
+                <TextArea fx:id="firstname" prefHeight="40" />
+            </VBox>
+
+            <VBox spacing="10" prefWidth="500">
+                <Label text="LASTNAME" />
+                <TextArea fx:id="lastname" prefHeight="40" />
+            </VBox>
+
+            <VBox spacing="10" prefWidth="500">
+                <Label text="NRC" />
+                <TextArea fx:id="nrc" prefHeight="40" />
+            </VBox>
+
+            <VBox spacing="10" prefWidth="500">
+                <Label text="PASSWORD" />
+                <TextArea fx:id="password" prefHeight="40" />
+            </VBox>
+
+            <Button fx:id="submit" text="SUBMIT"
+                    style="-fx-background-color: black; -fx-text-fill: white; -fx-border-radius:10"
+                    prefWidth="150" />
+        </VBox>
+    </children>
+</AnchorPane>

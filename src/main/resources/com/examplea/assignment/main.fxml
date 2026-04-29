@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1241.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.examplea.assignment.Controllers.mainController">
+
+    <!-- Header -->
+    <children>
+        <AnchorPane prefHeight="120.0" prefWidth="1241.0" style="-fx-background-color: gray;" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+              <Label layoutX="446.0" layoutY="39.0" text="welcome to the loan center">
+               <font>
+                  <Font size="30.0" />
+               </font>
+            </Label>
+         </children></AnchorPane>
+        <!-- Sidebar placeholder -->
+        <AnchorPane prefWidth="84.0" style="-fx-background-color: gray;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="120.0" />
+
+        <!-- Main content area -->
+        <ScrollPane fitToHeight="true" fitToWidth="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="84.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="120.0">
+            <content>
+                <VBox alignment="TOP_CENTER" spacing="20.0">
+                    <!-- Proper padding using Insets -->
+                    <padding>
+                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+                    </padding>
+
+                    <!-- Title -->
+                    <Label style="-fx-font-size: 28px; -fx-font-weight: bold;" text="REQUEST FOR A LOAN" underline="true" />
+
+                    <!-- Loan panes in a horizontal box -->
+                    <HBox alignment="CENTER" spacing="20.0">
+
+                        <!-- Loan Pane 1 -->
+                        <VBox fx:id="loanPane1" alignment="CENTER" prefHeight="200" prefWidth="300" spacing="10.0" style="-fx-border-color: black; -fx-background-color: #868e9e;">
+                            <Label fx:id="loanLabel1" style="-fx-font-size: 20px;" text="Loan Option 1" underline="true" />
+                            <Button fx:id="applyButton1" text="Apply" />
+                        </VBox>
+
+                        <!-- Loan Pane 2 -->
+                        <VBox fx:id="loanPane2" alignment="CENTER" prefHeight="200" prefWidth="300" spacing="10.0" style="-fx-border-color: black; -fx-background-color: #868e9e;">
+                            <Label fx:id="loanLabel2" style="-fx-font-size: 20px;" text="Loan Option 2" underline="true" />
+                            <Button fx:id="applyButton2" text="Apply" />
+                        </VBox>
+
+                        <!-- Loan Pane 3 -->
+                        <VBox fx:id="loanPane3" alignment="CENTER" prefHeight="200" prefWidth="300" spacing="10.0" style="-fx-border-color: black; -fx-background-color: #868e9e;">
+                            <Label fx:id="loanLabel3" style="-fx-font-size: 20px;" text="Loan Option 3" underline="true" />
+                            <Button fx:id="applyButton3" text="Apply" />
+                        </VBox>
+
+                    </HBox>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </children>
+</AnchorPane>
